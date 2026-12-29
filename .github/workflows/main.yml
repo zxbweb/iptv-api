@@ -10,6 +10,8 @@ name: Generate playlist manually
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 22 * * *'   # daily 06:00 Asia/Shanghai
 
 permissions:
   contents: read
